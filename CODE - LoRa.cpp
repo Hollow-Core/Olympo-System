@@ -5,6 +5,8 @@
 #include <Adafruit_GFX.h>       // SCREEN
 #include <Adafruit_SSD1306.h>   // SCREEN
 
+// TEST GITHUB
+
 // CONST BLOCK
 // 1. LoRa RADIO-COM PARAMETERS
 #define LORA_SCK 5
